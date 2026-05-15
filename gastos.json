@@ -1,0 +1,10 @@
+{
+    "gastos": [
+        {
+            "fecha": "2026-05-14",
+            "categoria": "comida",
+            "cantidad": 25000.0,
+            "descripcion": "rememeem"
+        }
+    ]
+}
